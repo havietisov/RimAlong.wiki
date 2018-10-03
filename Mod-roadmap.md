@@ -65,3 +65,5 @@ if you have any questions about roadmap or mod code, please, just make an issue 
 * :x: Remote player status UI
 * :x: Automatic desync detection
 * :x: Automatic desync solving
+* :x: Outfit settings
+* :x: Drug policies
