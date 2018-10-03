@@ -49,6 +49,7 @@ Question mark :question: means that feature doesn't work under certain condition
 * :x: Responding to random events
 * :x: Changing pawn name
 * :x: Setting bed types
+* :x: Setting bed owner
 * :x: Trade with guest traders
 * :x: Trade via orbital beacon
 * :x: Ship features(?)
