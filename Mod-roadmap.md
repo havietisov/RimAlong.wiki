@@ -38,3 +38,11 @@
 * :x: Trade with guest traders
 * :x: Trade via orbital beacon
 * :x: Ship features(?)
+* :x: Game save/load
+* :x: Steam networking
+* :x: Lobbie screen
+* :x: Chat window
+* :x: Player selected pawn UI
+* :x: Remote player status UI
+* :x: Automatic desync detection
+* :x: Automatic desync solving
