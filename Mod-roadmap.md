@@ -1,6 +1,8 @@
 Green checkmark ✔️ means that particular features was proven to work and sync between clients.  
 Red cross :x: means that either feature proven to NOT work, it just wasn't checked.  
 Question mark :question: means that feature doesn't work under certain conditions or might cause session end/game crash.   
+
+if you have any questions about roadmap or mod code, please, just make an issue in issue list.
   
 ### Basic coop features
 * ✔️ Pawn job prioritizing (works for most cases)
