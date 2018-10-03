@@ -17,6 +17,8 @@ Question mark :question: means that feature doesn't work under certain condition
 * :x: Strip
 * :x: Rearm trap
 * :x: Trap rearm modes
+* :x: Claim
+* :x: Grave open
 * ✔️ Designating wall mining
 * ✔️ Designating wall smoothing
 * ✔️ Placing building blueprints (all buildings have to be checked tho)
