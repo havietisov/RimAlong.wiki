@@ -27,6 +27,12 @@
 * :x:: Pawn finishing off command
 * ✔️: Animal slaughter command
 * ✔️: Placing spots 
+* :question:: Bill creation (some doesn't work yet)
+* ✔️: Bill item type filter
+* ✔️: Bill special item type filter
+* :x:: Bill target pawn filter
+* :x:: Bill item quality filter
+
 
 :question:
 :no_entry_sign:
