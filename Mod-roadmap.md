@@ -17,7 +17,6 @@ Question mark :question: means that feature doesn't work under certain condition
 * :x: Strip
 * :x: Rearm trap
 * :x: Trap rearm modes
-* :x: Claim
 * :x: Grave open
 * :x: Building install/uninstall
 * ✔️ Build copy command
