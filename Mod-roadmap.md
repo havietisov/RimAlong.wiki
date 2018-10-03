@@ -26,7 +26,7 @@
 * :x:: Pawn capture command
 * :x:: Pawn finishing off command
 * :heavy_check_mark:: Animal slaughter command
-* :x:: Placing spots 
+* ✔️: Placing spots 
 
 :question:
 :no_entry_sign:
