@@ -12,6 +12,11 @@ Question mark :question: means that feature doesn't work under certain condition
 * ✔️ Designating plant harvest
 * :question: Designating creature hunt (buggy)
 * :question: Designating creature tame (buggy)
+* :x: Plan
+* :x: Claim
+* :x: Strip
+* :x: Rearm trap
+* :x: Trap rearm modes
 * ✔️ Designating wall mining
 * ✔️ Designating wall smoothing
 * ✔️ Placing building blueprints (all buildings have to be checked tho)
