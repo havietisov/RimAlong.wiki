@@ -10,8 +10,8 @@ Question mark :question: means that feature doesn't work under certain condition
 * ✔️ Designating map chunks to haul  
 * ✔️ Designating plant cut
 * ✔️ Designating plant harvest
-* ✔️ Designating creature hunt (buggy)
-* ✔️ Designating creature tame (buggy)
+* :question: Designating creature hunt (buggy)
+* :question: Designating creature tame (buggy)
 * ✔️ Designating wall mining
 * ✔️ Designating wall smoothing
 * ✔️ Placing building blueprints (all buildings have to be checked tho)
