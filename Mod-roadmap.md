@@ -1,38 +1,40 @@
 ### Basic coop features
-* ✔️: Pawn job prioritizing (works for most cases)
+* ✔️ Pawn job prioritizing (works for most cases)
 * :x: Pawn draft mode toggle 
 * :x: Pawn controls in draft mode  
 * :x: Pawn clear prioritized job  
-* ✔️: Designating map chunks to haul  
-* ✔️: Designating plant cut
-* ✔️: Designating plant harvest
-* ✔️: Designating creature hunt (buggy)
-* ✔️:Designating creature tame (buggy)
-* ✔️:Designating wall mining
-* ✔️: Designating wall smoothing
-* ✔️:Placing building blueprints (all buildings have to be checked tho)
-* ✔️:Stuffed building blueprints (all buildings have to be checked tho)
-* ✔️:Aligned building blueprints (all buildings have to be checked tho)
-* ✔️: Wall blueprints
-* ✔️: Stuffed wall blueprints
-* ✔️:Cancelling designation with using orders tools
-* ✔️:Cancelling designation via thing control panel
-* ✔️:Item forbidding/allowing  
-* ✔️:Creating build roof area with default name
-* :x:: Forbidden area making
-* :x:: Forbidden area name change
-* :x:: Allowing pawns to specific area
-* :x:: Setting pawn medical treatment
-* :x:: Pawn capture command
-* :x:: Pawn finishing off command
-* ✔️: Animal slaughter command
-* ✔️: Placing spots 
-* :question:: Bill creation (some doesn't work yet)
-* ✔️: Bill item type filter
-* ✔️: Bill special item type filter
-* :x:: Bill target pawn filter
-* :x:: Bill item quality filter
-
-
-:question:
-:no_entry_sign:
+* ✔️ Designating map chunks to haul  
+* ✔️ Designating plant cut
+* ✔️ Designating plant harvest
+* ✔️ Designating creature hunt (buggy)
+* ✔️ Designating creature tame (buggy)
+* ✔️ Designating wall mining
+* ✔️ Designating wall smoothing
+* ✔️ Placing building blueprints (all buildings have to be checked tho)
+* ✔️ Stuffed building blueprints (all buildings have to be checked tho)
+* ✔️ Aligned building blueprints (all buildings have to be checked tho)
+* ✔️ Wall blueprints
+* ✔️ Stuffed wall blueprints
+* ✔️ Cancelling designation with using orders tools
+* ✔️ Cancelling designation via thing control panel
+* ✔️ Item forbidding/allowing  
+* ✔️ Creating build roof area with default name
+* :x: Forbidden area making
+* :x: Forbidden area name change
+* :x: Allowing pawns to specific area
+* :x: Setting pawn medical treatment
+* :x: Pawn capture command
+* :x: Pawn finishing off command
+* ✔️ Animal slaughter command
+* ✔️ Placing spots 
+* :question: Bill creation (some doesn't work yet)
+* ✔️ Bill item type filter
+* ✔️ Bill special item type filter
+* :x: Bill target pawn filter
+* :x: Bill item quality filter
+* :x: Responding to random events
+* :x: Changing pawn name
+* :x: Setting bed types
+* :x: Trade with guest traders
+* :x: Trade via orbital beacon
+* :x: Ship features(?)
