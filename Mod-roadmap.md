@@ -36,6 +36,8 @@ Question mark :question: means that feature doesn't work under certain condition
 * ✔️ Bill special item type filter
 * :x: Bill target pawn filter
 * :x: Bill item quality filter
+* :x: Changing growing zone plant type
+* :x: Changing hydroponics plant type
 * :x: Responding to random events
 * :x: Changing pawn name
 * :x: Setting bed types
