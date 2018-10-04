@@ -18,8 +18,8 @@ Overall completion : 20/61 (32%)
 * :x: Claim
 * :x: Strip
 * :x: Rearm trap
-* :x: Trap rearm modes
-* :x: Grave open
+* ✔️ Trap rearm modes
+* ✔️ Grave open
 * :x: Building install/uninstall
 * ✔️ Build copy command
 * ✔️ Designating wall mining
@@ -42,6 +42,7 @@ Overall completion : 20/61 (32%)
 * ✔️ Animal slaughter command
 * ✔️ Placing spots 
 * :question: Bill creation (some doesn't work yet)
+* :x: Grave corpse filter  
 * ✔️ Bill item type filter
 * ✔️ Bill special item type filter
 * :x: Food restrictions
