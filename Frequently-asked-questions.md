@@ -8,8 +8,7 @@ Hopefully somewhere around December. But no promises!
 Mod support is one of the main goals  
   
 # 4. Will game updates break the mp?  
-Possibly, yes, but 6opo doesn't expect any minor changes to break it too much of it. I mean, 6 is making multiplayer for a game that did not initially support it. It's been from the ground up.  
-Check out SkyrimTogether mod for reference  
+Possibly, yes, but I doen't expect any minor changes to break it too much of it. 
   
 # 5. How many players this will support?  
 Technically, as many as you might want to, but most likely limit would be 8 ppl max. Anyway, you would be able to override it.  
