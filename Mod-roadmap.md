@@ -3,8 +3,9 @@ Red cross :x: means that either feature proven to NOT work, it just wasn't check
 Question mark :question: means that feature doesn't work under certain conditions or might cause session end/game crash.   
 
 if you have any questions about roadmap or mod code, please, just make an issue in issue list.
-Overall completion : 22/62 (35%)  
+Overall completion : 27/65 (41%)  
 ### Basic coop features
+* ✔️ Deconstruct command
 * ✔️ Pawn job prioritizing (works for most cases)
 * :x: Pawn draft mode toggle 
 * :x: Pawn controls in draft mode  
@@ -12,10 +13,13 @@ Overall completion : 22/62 (35%)
 * ✔️ Designating map chunks to haul  
 * ✔️ Designating plant cut
 * ✔️ Designating plant harvest
-* :question: Designating creature hunt (buggy)
-* :question: Designating creature tame (buggy)
-* :x: Plan
-* :x: Claim
+* ✔️ Designating creature hunt  
+* ✔️ Designating creature tame  
+* ✔️ Plan assign
+* :x: Plan cancel
+* :x: Force wear command
+* :x: Equip command
+* ✔️ Claim
 * :x: Strip
 * :x: Rearm trap
 * ✔️ Trap rearm modes
