@@ -7,7 +7,7 @@ Not as much as you might expect. First of all, calls of methods, that are very c
 
 # Ok, but what about other mods?  
 Other mods should work as well, while certain conditions are met. Those conditions are :  
-1. You should not issue new input methods. New gizmos, hotkeys and float panel entries might not catch up automatically. You would need testing.    
+1. You should not issue new input methods. New gizmos, hotkeys and float panel entries might not catch up automatically. You would need testing. If they won't catch up automatically, refer to RimAlongContaner wiki on how to catch up your input manually (WIP).  
   
 2. You should not use Verse.Rand somewhere outside TickList entity. Using it outside TickList entity OR in a context of UI callback, hotkey callback or float panel callback, would cause session to desynchronize because it would move session to volatile state with internal RNG having different iteration count in different clients. tldr: in case automatic desync detection routines detect desync, just stick with System.Random or UnityEngine.Random. Or you might ask me in discord/create an issue in this repo and explain what's the problem. If I won't be too much busy, I would help.  
-
+  
