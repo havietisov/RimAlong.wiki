@@ -3,13 +3,13 @@ Red cross :x: means that either feature proven to NOT work, it just wasn't check
 Question mark :question: means that feature doesn't work under certain conditions or might cause session end/game crash.   
 
 if you have any questions about roadmap or mod code, please, just make an issue in issue list.
-Overall completion : 29/66 (44%)  
+Overall completion : 33/68 (49%)  
 ### Basic coop features
 * ✔️ Deconstruct command
 * ✔️ Pawn job prioritizing (works for most cases)
 * ✔️ Pawn draft mode toggle 
 * ✔️ Door hold toggle
-* :x: Pawn controls in draft mode  
+* :question: Pawn controls in draft mode  (can't move yet)
 * :x: Pawn clear prioritized job  
 * ✔️ Designating map chunks to haul  
 * ✔️ Designating plant cut
@@ -18,8 +18,8 @@ Overall completion : 29/66 (44%)
 * ✔️ Designating creature tame  
 * ✔️ Plan assign
 * :x: Plan cancel
-* :x: Force wear command
-* :x: Equip command
+* ✔️ Force wear command
+* ✔️ Equip command
 * ✔️ Claim
 * :x: Strip
 * :x: Rearm trap
@@ -43,7 +43,9 @@ Overall completion : 29/66 (44%)
 * :x: Allowing pawns to specific area
 * :x: Setting pawn medical treatment
 * :x: Pawn capture command
+* ✔️ Pawn rescue command
 * :x: Pawn finishing off command
+* ✔️ Consume meal command
 * ✔️ Animal slaughter command
 * ✔️ Placing spots 
 * :question: Bill creation (some doesn't work yet)
