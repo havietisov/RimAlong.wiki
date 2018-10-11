@@ -10,4 +10,6 @@ Other mods should work as well out of the box, while certain conditions are met.
 1. Mods should not issue new input methods. New gizmos, hotkeys and float panel entries might not catch up automatically. You would need testing. If they won't catch up automatically, refer to RimAlongContaner wiki on how to catch up your input manually (WIP).  
   
 2. Mods should not use Verse.Rand somewhere outside TickList context. Using it outside TickList context OR in a context of UI callback, hotkey callback or float panel callback, would cause session to desynchronize because it would move session to volatile state with internal RNG having different iteration count in different clients. tldr: in case automatic desync detection routines detect desync, just stick with System.Random or UnityEngine.Random. Or you might ask me in discord/create an issue in this repo and explain what's the problem. If I won't be too much busy, I would help.  
+
   
+So, even if those conditions aren't satisfied, it's not the end of the world! It is always possible to make other mods MP compatible. Refer to RimAlong source code (not published YET), this page, and RimAlongContainer wiki (WIP)  
