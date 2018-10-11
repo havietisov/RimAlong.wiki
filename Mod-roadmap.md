@@ -3,11 +3,12 @@ Red cross :x: means that either feature proven to NOT work, it just wasn't check
 Question mark :question: means that feature doesn't work under certain conditions or might cause session end/game crash.   
 
 if you have any questions about roadmap or mod code, please, just make an issue in issue list.
-Overall completion : 27/65 (41%)  
+Overall completion : 29/66 (44%)  
 ### Basic coop features
 * ✔️ Deconstruct command
 * ✔️ Pawn job prioritizing (works for most cases)
-* :x: Pawn draft mode toggle 
+* ✔️ Pawn draft mode toggle 
+* ✔️ Door hold toggle
 * :x: Pawn controls in draft mode  
 * :x: Pawn clear prioritized job  
 * ✔️ Designating map chunks to haul  
