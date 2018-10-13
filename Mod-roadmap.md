@@ -3,25 +3,25 @@ Red cross :x: means that either feature proven to NOT work, it just wasn't check
 Question mark :question: means that feature doesn't work under certain conditions or might cause session end/game crash.   
 
 if you have any questions about roadmap or mod code, please, just make an issue in issue list.
-Overall completion : 33/68 (49%)  
+Overall completion : 42/68 (60%)  
 ### Basic coop features
 * ✔️ Deconstruct command
 * ✔️ Pawn job prioritizing (works for most cases)
 * ✔️ Pawn draft mode toggle 
 * ✔️ Door hold toggle
-* :question: Pawn controls in draft mode  (can't move yet)
-* :x: Pawn clear prioritized job  
+* ✔️ Pawn controls in draft mode
+* ✔️ Pawn clear prioritized job  
 * ✔️ Designating map chunks to haul  
 * ✔️ Designating plant cut
 * ✔️ Designating plant harvest
 * ✔️ Designating creature hunt  
 * ✔️ Designating creature tame  
 * ✔️ Plan assign
-* :x: Plan cancel
+* ✔️ Plan cancel
 * ✔️ Force wear command
 * ✔️ Equip command
 * ✔️ Claim
-* :x: Strip
+* ✔️ Strip
 * :x: Rearm trap
 * ✔️ Trap rearm modes
 * ✔️ Grave open
@@ -42,9 +42,9 @@ Overall completion : 33/68 (49%)
 * :x: Forbidden area name change
 * :x: Allowing pawns to specific area
 * :x: Setting pawn medical treatment
-* :x: Pawn capture command
+* ✔️ Pawn capture command
 * ✔️ Pawn rescue command
-* :x: Pawn finishing off command
+* ✔️ Pawn finishing off command
 * ✔️ Consume meal command
 * ✔️ Animal slaughter command
 * ✔️ Placing spots 
@@ -56,11 +56,11 @@ Overall completion : 33/68 (49%)
 * :x: Renaming buildings
 * :x: Bill target pawn filter
 * :x: Bill item quality filter
-* :x: Changing growing zone plant type
-* :x: Changing hydroponics plant type
+* ✔️ Changing growing zone plant type
+* ✔️ Changing hydroponics plant type
 * :x: Responding to random events
 * :x: Changing pawn name
-* :x: Setting bed types
+* ✔️ Setting bed types
 * :x: Setting bed owner
 * :x: Trade with guest traders
 * :x: Trade via orbital beacon
