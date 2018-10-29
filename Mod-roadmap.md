@@ -3,7 +3,7 @@ Red cross :x: means that either feature proven to NOT work, it just wasn't check
 Question mark :question: means that feature doesn't work under certain conditions or might cause session end/game crash.   
 
 if you have any questions about roadmap or mod code, please, just make an issue in issue list.
-Overall completion : 42/68 (60%)  
+Overall completion : 46/70 (65%)  
 ### Basic coop features
 * ✔️ Deconstruct command
 * ✔️ Pawn job prioritizing (works for most cases)
@@ -38,6 +38,8 @@ Overall completion : 42/68 (60%)
 * ✔️ Cancelling designation via thing control panel
 * ✔️ Item forbidding/allowing  
 * ✔️ Creating build roof area with default name
+* ✔️ Bill reorder
+* ✔️ Bill deletion
 * :x: Forbidden area making
 * :x: Forbidden area name change
 * :x: Allowing pawns to specific area
@@ -48,13 +50,13 @@ Overall completion : 42/68 (60%)
 * ✔️ Consume meal command
 * ✔️ Animal slaughter command
 * ✔️ Placing spots 
-* :question: Bill creation (some doesn't work yet)
-* :x: Grave corpse filter  
+* :question: Bill creation (slow af due to thingfilters, need to make further testing with different bill types)
+* ✔️ Grave corpse filter  
 * ✔️ Bill item type filter
 * ✔️ Bill special item type filter
 * :x: Food restrictions
 * :x: Renaming buildings
-* :x: Bill target pawn filter
+* ✔️ Bill target pawn filter
 * :x: Bill item quality filter
 * ✔️ Changing growing zone plant type
 * ✔️ Changing hydroponics plant type
