@@ -3,7 +3,7 @@ Red cross :x: means that either feature proven to NOT work, it just wasn't check
 Question mark :question: means that feature doesn't work under certain conditions or might cause session end/game crash.   
 
 if you have any questions about roadmap or mod code, please, just make an issue in issue list.
-Overall completion : 46/70 (65%)  
+Overall completion : 48/70 (65%)  
 ### Basic coop features
 * ✔️ Deconstruct command
 * ✔️ Pawn job prioritizing (works for most cases)
@@ -50,7 +50,7 @@ Overall completion : 46/70 (65%)
 * ✔️ Consume meal command
 * ✔️ Animal slaughter command
 * ✔️ Placing spots 
-* :question: Bill creation (slow af due to thingfilters, need to make further testing with different bill types)
+* ✔️ Bill creation (slow af due to thingfilters, need to make further testing with different bill types)
 * ✔️ Grave corpse filter  
 * ✔️ Bill item type filter
 * ✔️ Bill special item type filter
@@ -73,7 +73,7 @@ Overall completion : 46/70 (65%)
 * :x: Chat window
 * :x: Player selected pawn UI
 * :x: Remote player status UI
-* :x: Automatic desync detection
+* ✔️ Automatic desync detection
 * :x: Automatic desync solving
 * :x: Outfit settings
 * :x: Drug policies
