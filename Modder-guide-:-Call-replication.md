@@ -5,5 +5,10 @@ ParrotWrapper.ParrotPatchExpressiontarget<Action<Bill_Production, int>>((Bill_Pr
 `BillRepeatModeUtilityPatch.SetBillTargetCount` is a static method, that does very simple thing - assigns a value to variable : 
 
 ```CSharp
+[MethodImpl(MethodImplOptions.NoInlining)]
+public static void SetBillRepeatType(Bill_Production bill, BillRepeatModeDef repeatMode)
+{
+    bill.repeatMode = repeatMode;
+}
 
 ```
