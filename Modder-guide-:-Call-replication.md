@@ -20,3 +20,4 @@ If you leave this method untouched, it would work as specified : it would just m
 ParrotWrapper.ParrotPatchExpressiontarget<Action<ExampleClass>>((ExampleClass __instance) => __instance.Do());
 ```
 In this case, calling `Do` on any instance of `ExampleClass`, will call `ExampleClass.Do` method on all clients by serializing `ExampleClass` and sending method index to call. 
+4. In order to have a successful replication, ALL clients have to call `ParrotPatchExpressionTarget`,  thus, it should be done during mod initialization, and not during session.
