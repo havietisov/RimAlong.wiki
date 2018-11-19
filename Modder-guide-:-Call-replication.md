@@ -12,4 +12,4 @@ public static void SetBillRepeatType(Bill_Production bill, BillRepeatModeDef rep
 }
 
 ```
-If you leave this method untouched, it would work as specified : it would just move `repeatMode` to a specified field. Nothing exciting, huh? But IF you `ParrotPatch` it, things gonna change drastically. After patch, method would serialize it's arguments and it's body would be magically called at every client in session.
+If you leave this method untouched, it would work as specified : it would just move `repeatMode` to a specified field. Nothing exciting, huh? But IF you `ParrotPatch` it, things gonna change drastically. After patch, method would serialize it's arguments and it's body would be magically called at every client in session. A little note, tho : you have to make sure that very small methods, like that one, won't be inlined. This is why `[MethodImpl(MethodImplOptions.NoInlining)]` is applied.
