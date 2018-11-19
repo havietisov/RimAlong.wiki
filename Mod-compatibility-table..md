@@ -1,1 +1,1 @@
-:x: - Allow tool (need RimAlong to be modified)
+:x: - Allow tool (RimAlong needs to be modified)
