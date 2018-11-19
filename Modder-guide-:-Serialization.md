@@ -105,4 +105,4 @@ namespace CooperateRim
 }
 ```
 
-Here, every `FloatMenuOption` will actually replicate invocation of method, that will create bill, using `Recipedef`, that already exists at every remote client.
+Here, every `FloatMenuOption` will actually replicate invocation of method, that will create bill, using `Recipedef`, that already exists at every remote client (`MakeNewBillAt` is "ParrotPatched").
