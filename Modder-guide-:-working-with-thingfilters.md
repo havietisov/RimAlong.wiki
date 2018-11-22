@@ -26,3 +26,5 @@ Thingfilters are special. And the reason for that is the cheap way they were imp
 //this is NOT gonna work!
 ParrotWrapper.ParrotPatchExpressiontarget<Action<ThingFilter, ThingDef>>((ThingFilter __instance, ThingDef thing) => __instance.SetAllow(thing, true));
 ```
+Refer to `ITab_Storage` patch!
+
