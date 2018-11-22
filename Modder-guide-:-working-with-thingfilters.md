@@ -20,4 +20,4 @@ Thingfilters are special. And the reason for that is the cheap way they were imp
 
 ```
 
-`ThingFilterPatch.thingFilterCallerStack` is used inside patches done to a thingfitler itself. In that way, RimAlong would be able to find exact same object at remote machine and perform modification of it's thingfilter. Right now typeset that can be handled inside that routine is pretty limited. Also, this entire routine might be changed in the future.
+`ThingFilterPatch.thingFilterCallerStack` is used inside patches done to a thingfitler itself. In that way, RimAlong would be able to find exact same object at remote machine and perform modification of it's thingfilter. Right now typeset that can be handled inside that routine is pretty limited. Also, this entire routine might be changed in the nearest future.
