@@ -19,3 +19,5 @@ Thingfilters are special. And the reason for that is the cheap way they were imp
     }
 
 ```
+
+`ThingFilterPatch.thingFilterCallerStack` is used inside patches done to a thingfitler itself. In that way, RimAlong would be able to find exact same object at remote machine and perform modification of it's thingfilter.
