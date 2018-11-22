@@ -3,7 +3,7 @@ Thingfilters are special. And the reason for that is the cheap way they were imp
 ```CSharp
 [HarmonyPatch(typeof(ITab_Storage))]
     [HarmonyPatch("FillTab")]
-    class BillPatches__
+    class ITab_StoragePatch
     {
         [HarmonyPrefix]
         public static void Prefix(ITab_Storage __instance)
