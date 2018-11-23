@@ -14,4 +14,4 @@ Then, **it's absolutely necessary** to read the articles, that are designated to
 * [Serialization](https://github.com/6opoDuJIo/RimAlong/wiki/Modder-guide-:-Serialization)
 * [Working with thingfilters](https://github.com/6opoDuJIo/RimAlong/wiki/Modder-guide-:-working-with-thingfilters)  
 
-All pull requests should be attached to some issue. If there's no existing issue, well, create one then! Pull requests without being attached to issues would be `thrown outta airlock` immediately. Please, make issues or use existing ones!
+All pull requests should be attached to some issue. If there's no existing issue, well, create one then! Pull requests that aren't attached to any issue would be `thrown outta airlock` immediately. Please, make issues or use existing ones!
