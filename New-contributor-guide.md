@@ -4,7 +4,7 @@ First of all, you need to read [about basic concepts](https://github.com/6opoDuJ
 Then, you need to know about the current project state. (Roadmap page)[https://github.com/6opoDuJIo/RimAlong/wiki/Mod-roadmap], as well as (this)[https://www.reddit.com/r/RimWorld/comments/9fbema/rimalong_another_approach_on_multiplayer_for/](reading every link in that post is not necessary), (this)[https://www.reddit.com/r/RimWorld/comments/9vqcwg/rimalong_multiplayer_mod_quick_progress_update_23/] reddit posts and (watching this video)[https://youtu.be/HRFXLbfLa5U], would give you some clarity about project state. This is necessary! **Don't** re-invent things that are already functioning, **unless you do it for sake of eliminating some bugs**! 
 
 Then, **it's absolutely necessary** to read the articles, that are designated to give info to other modders. This stuff is used inside the mod core as well : 
-*  [Call replication](https://github.com/6opoDuJIo/RimAlong/wiki/Modder-guide-:-Call-replication)]
-* (Serialization)[https://github.com/6opoDuJIo/RimAlong/wiki/Modder-guide-:-Serialization]  
-* (Working with thingfilters)[https://github.com/6opoDuJIo/RimAlong/wiki/Modder-guide-:-working-with-thingfilters]  
+* [Call replication](https://github.com/6opoDuJIo/RimAlong/wiki/Modder-guide-:-Call-replication)
+* [Serialization](https://github.com/6opoDuJIo/RimAlong/wiki/Modder-guide-:-Serialization)
+* [Working with thingfilters](https://github.com/6opoDuJIo/RimAlong/wiki/Modder-guide-:-working-with-thingfilters)  
 
