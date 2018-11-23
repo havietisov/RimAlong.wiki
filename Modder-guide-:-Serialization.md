@@ -106,7 +106,7 @@ namespace CooperateRim
 ```
 
 Here, every `FloatMenuOption` will actually replicate invocation of method, that will create bill, using `Recipedef`, that already exists at every remote client (`MakeNewBillAt` is "ParrotPatched").
-After declaring the surrogate, you have to tell `SerializatoinService` about that : 
+After declaring the surrogate, you have to tell `SerializationService` about that : 
 ```CSharp
 SerializationService.AppendSurrogate(typeof(Thing), new ThingSurrogate());
 ```   
