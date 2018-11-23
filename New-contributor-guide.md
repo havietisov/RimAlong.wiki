@@ -1,0 +1,2 @@
+Utility of this page is to contain links for information, that is necessary to understand the concept and current project state, for anyone who's willing to contribute.
+First of all, you need to read (about basic concepts)[https://github.com/6opoDuJIo/RimAlong/wiki/Okay,-what's-the-concept%3F]. Especially the (gamasutra article)[https://www.gamasutra.com/view/feature/131503/1500_archers_on_a_288_network_.php].
