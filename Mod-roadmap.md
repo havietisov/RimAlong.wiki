@@ -67,7 +67,7 @@ Overall completion : 48/70 (65%)
 * :x: Trade with guest traders
 * :x: Trade via orbital beacon
 * :x: Ship features(?)
-* :x: Game save/load
+* ✔️ Game hosting from a savefile
 * :x: Steam networking
 * :x: Lobbie screen
 * :x: Chat window
