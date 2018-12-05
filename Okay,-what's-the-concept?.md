@@ -12,4 +12,4 @@ You have to keep in mind following things:
 2. Using Verse.Rand somewhere outside of existing licklist context would cause desync for sure. Using it outside TickList context OR in a context of UI callback, hotkey callback or float panel callback, would cause session to desynchronize because it would move session to volatile state with internal RNG having different iteration count in different clients. tldr: in case automatic desync detection routines detect desync, just stick with System.Random or UnityEngine.Random. Or you might ask me in discord/create an issue in this repo and explain what's the problem. If I won't be too much busy, I would help.  
 
   
-So, even if those conditions aren't satisfied, it's not the end of the world! It is always possible to make other mods MP compatible. Refer to RimAlong source code (not published YET), this page, and RimAlongContainer wiki (WIP)  
+So, even if those conditions aren't satisfied, it's not the end of the world! It is always possible to make other mods MP compatible. Refer to RimAlong source code and other sections on a wiki.
