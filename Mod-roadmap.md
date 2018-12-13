@@ -3,7 +3,7 @@ Red cross :x: means that either feature proven to NOT work, or it just wasn't ch
 Question mark :question: means that feature doesn't work under certain conditions or might cause session end/game crash.   
 
 if you have any questions about roadmap or mod code, please, just make an issue in issue list.
-Overall completion : 48/70 (65%)  
+Overall completion : 50/70 (71%)  
 ### Basic coop features
 * ✔️ Deconstruct command
 * ✔️ Pawn job prioritizing (works for most cases)
@@ -25,7 +25,7 @@ Overall completion : 48/70 (65%)
 * :x: Rearm trap
 * ✔️ Trap rearm modes
 * ✔️ Grave open
-* :x: Building install/uninstall
+* ✔️ Building install/uninstall
 * ✔️ Build copy command
 * ✔️ Designating wall mining
 * ✔️ Designating wall smoothing
@@ -40,7 +40,7 @@ Overall completion : 48/70 (65%)
 * ✔️ Creating build roof area with default name
 * ✔️ Bill reorder
 * ✔️ Bill deletion
-* :x: Forbidden area making
+* ✔️ Forbidden area making
 * :x: Forbidden area name change
 * :x: Allowing pawns to specific area
 * :x: Setting pawn medical treatment
