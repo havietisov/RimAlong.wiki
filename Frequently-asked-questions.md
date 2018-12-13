@@ -2,7 +2,7 @@
 Nope  
   
 # 2. Release date?  
-Hopefully somewhere around December. But no promises!  
+Hopefully somewhere around Q1 2019. But no promises!  
   
 # 3. Will this be compatible with other mods?  
 Mod support is one of the main goals  
