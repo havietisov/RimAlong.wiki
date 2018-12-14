@@ -3,7 +3,7 @@ Red cross :x: means that either feature proven to NOT work, or it just wasn't ch
 Question mark :question: means that feature doesn't work under certain conditions or might cause session end/game crash.   
 
 if you have any questions about roadmap or mod code, please, just make an issue in issue list.
-Overall completion : 50/70 (71%)  
+Overall completion : 52/70 (74%)  
 ### Basic coop features
 * ✔️ Deconstruct command
 * ✔️ Pawn job prioritizing (works for most cases)
@@ -41,8 +41,8 @@ Overall completion : 50/70 (71%)
 * ✔️ Bill reorder
 * ✔️ Bill deletion
 * ✔️ Forbidden area making
-* :x: Forbidden area name change
-* :x: Allowing pawns to specific area
+* ✔️ Forbidden area name change
+* ✔️ Allowing pawns to specific area
 * :x: Setting pawn medical treatment
 * ✔️ Pawn capture command
 * ✔️ Pawn rescue command
